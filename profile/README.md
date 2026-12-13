@@ -16,6 +16,7 @@
 | [虚拟机多桌面工作台 · VM Unified GUI](https://github.com/alistrode/vm-unified-gui) |  Ubuntu 虚拟机的多容器只使用一个统一图形界面和桌面。 |
 | [代码图谱分块库 · Elixir SQLite Chunker](https://github.com/alistrode/elixir-sqlite-chunker) | 连接 Elixir 函数块、SQLite 存储与图谱节点的代码编辑ai工具。 |
 | [远程电脑连接器 3.0 · SSH Relay 3.0](https://github.com/alistrode/ssh-relay-3.0) | 集成 MCP 工具的公网 SSH 中继与远程操作程序。 |
+| [远程电脑连接器 5.4 · SSH Relay Pro 5.4](https://github.com/alistrode/ssh-relay-5.4) | 双向配对、5 台并发与一键下载部署的桌面远程操作程序。 |
 | [远程电脑连接器 5.7 · SSH Relay Pro 5.7](https://github.com/alistrode/ssh-relay-5.7) | 支持设备配对、任务恢复与云端运行的远程电脑操作程序。 |
 | [远程电脑连接器 5.8 · SSH Relay Pro 5.8](https://github.com/alistrode/ssh-relay-5.8) | SSH Relay 系列的后续远程连接版本。 |
 | [系统装机助手 · OpenDeploy](https://github.com/alistrode/open-deploy) | 面向 PXVIRT 虚拟化系统的安装介质制作与部署恢复工具。 |
