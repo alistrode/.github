@@ -20,5 +20,6 @@
 | [远程电脑连接器 5.7 · SSH Relay Pro 5.7](https://github.com/alistrode/ssh-relay-5.7) | 支持设备配对、任务恢复与云端运行的远程电脑操作程序。 |
 | [远程电脑连接器 5.8 · SSH Relay Pro 5.8](https://github.com/alistrode/ssh-relay-5.8) | SSH Relay 系列的后续远程连接版本。 |
 | [系统装机助手 · OpenDeploy](https://github.com/alistrode/open-deploy) | 面向 PXVIRT 虚拟化系统的安装介质制作与部署恢复工具。 |
+| [历法台 · Lifa](https://github.com/alistrode/lifa) | 以津梁为地块，观太阳、太阴、群星、居舍、水文、天地、四季的本地观象台。 |
 | [待整理项目 · Pending Project](https://github.com/alistrode/-) | 尚待补充项目资料的仓库入口。 |
 | [项目索引 · Project Index](https://github.com/alistrode/project-index) | 组织项目索引、分发包、来源与功能介绍。 |
