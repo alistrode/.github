@@ -25,5 +25,6 @@
 | [津梁中控台 · Jinliang Console](https://github.com/alistrode/jinliang-console) | 收录申请台账、回执与站点匿名自检的本地中控面板。 |
 | [比价雷达 · PriceRadar](https://github.com/alistrode/price-radar) | 卡网 AI 订阅与谷歌 Gemini / GLM API 中转的公开价格比价工具。 |
 | [津梁token经济眼 · Jinliang Token Eye](https://github.com/alistrode/jinliang-token-eye) | 监测中国 AI API 中转与词元经济的宏观数据观测台。 |
+| [AI老友爆料人 · AI Old Friend Leak Desk](https://github.com/alistrode/ai-laoyou-baoliaoren) | 雪窗报房式每日 AI 行业内参：读全文、做译笔、排报纸。 |
 | [待整理项目 · Pending Project](https://github.com/alistrode/-) | 尚待补充项目资料的仓库入口。 |
 | [项目索引 · Project Index](https://github.com/alistrode/project-index) | 组织项目索引、分发包、来源与功能介绍。 |
